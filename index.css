@@ -56,13 +56,23 @@ header nav a {
   gap: 10px;
 }
 
+.botones {
+  display: flex;
+  gap: 10px;
+}
+
 .btnReg,
 .btnSign {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 92px;
   height: 40px;
   border-radius: 6px;
   font-size: 15px;
   font-weight: 500;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 
 .btnReg {
