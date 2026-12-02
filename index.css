@@ -88,8 +88,7 @@ header nav a {
 }
 
 main {
-  width: calc(100% - 100px);
-  max-width: 1240px;
+  width: 1240px;
   margin: 20px auto 0;
 }
 
@@ -462,9 +461,8 @@ main {
 }
 
 footer {
-  display: grid;
-  grid-template-columns: 1.5fr repeat(4, 1fr);
-  gap: 40px;
+  display: flex;
+  justify-content: space-between;
   margin-top: 80px;
   padding-bottom: 40px;
 }
@@ -479,7 +477,7 @@ footer {
 .navFooter h2 {
   font-size: 16px;
   font-weight: 600;
-  margin: 0 0 16px;
+  margin: 0 0 20px;
 }
 
 .navFooter ul {
