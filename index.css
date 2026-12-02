@@ -135,7 +135,7 @@ main {
   left: 50%;
   transform: translateX(-50%);
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
   width: 1030px;
   padding: 8px;
@@ -165,7 +165,10 @@ main {
   width: 170px;
 }
 
-.guests,
+.guests {
+  width: 210px;
+}
+
 .search {
   width: 148px;
 }
@@ -213,8 +216,6 @@ main {
   width: 32px;
   height: 32px;
   margin-left: 24px;
-  object-fit: contain;
-  flex-shrink: 0;
 }
 
 .avisoCovid p {
