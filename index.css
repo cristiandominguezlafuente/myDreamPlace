@@ -488,14 +488,18 @@ footer {
 }
 
 .navFooter li {
+  margin-bottom: 8px;
+}
+
+.navFooter a {
   color: #4f4f4f;
   font-size: 14px;
   font-weight: 400;
   line-height: 140%;
-  margin-bottom: 8px;
+  text-decoration: none;
 }
 
-.navFooter .seeMore {
+.navFooter .seeMore a {
   color: #2f80ed;
 }
 
