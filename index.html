@@ -56,29 +56,33 @@
           </p>
         </div>
 
-        <nav class="buscador">
-          <button class="wayg">
+        <form class="buscador" action="#" method="get">
+          <label class="wayg">
             <img class="icono" src="img/iconoUbicacion.png" alt="" />
-            Where are you going?
-          </button>
+            <input
+              type="text"
+              name="destination"
+              placeholder="Where are you going?"
+            />
+          </label>
 
-          <button class="cid">
+          <label class="cid">
             <img class="icono" src="img/iconoCalendario.png" alt="" />
-            Check in date
-          </button>
+            <input type="text" name="checkin" placeholder="Check in date" />
+          </label>
 
-          <button class="cod">
+          <label class="cod">
             <img class="icono" src="img/iconoCalendario.png" alt="" />
-            Check out date
-          </button>
+            <input type="text" name="checkout" placeholder="Check out date" />
+          </label>
 
-          <button class="guests">
+          <label class="guests">
             <img class="icono" src="img/iconoUsuario.png" alt="" />
-            Guests
-          </button>
+            <input type="number" name="guests" placeholder="Guests" min="1" />
+          </label>
 
-          <button class="search">Search</button>
-        </nav>
+          <button class="search" type="submit">Search</button>
+        </form>
       </section>
 
       <section class="avisoCovid">
